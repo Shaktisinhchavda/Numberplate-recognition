@@ -1,0 +1,5 @@
+train: D:\Numberplate_recog\dataset\images\train
+val: D:\Numberplate_recog\dataset\images\val
+
+nc: 1
+names: ['numberplate']
